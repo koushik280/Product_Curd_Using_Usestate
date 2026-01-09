@@ -99,7 +99,7 @@ function App() {
       };
 
       newProducts = [...products, newProduct];
-      // saveProducts(newProducts);
+      
     } else {
       // UPDATE
       newProducts = products.map((product) =>
@@ -108,7 +108,7 @@ function App() {
           : product
       );
 
-      // saveProducts(newProducts);
+      
       setEditingId(null);
     }
     saveProducts(newProducts);
